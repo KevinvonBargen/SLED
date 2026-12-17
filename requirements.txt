@@ -1,0 +1,21 @@
+# Runtime requirements of SLED.
+#
+# JAX installation is hardware-specific. The plain jax/jaxlib requirements below
+# are suitable for CPU-oriented smoke tests. For CUDA/TPU environments, install
+# the matching JAX build recommended for that platform before running full
+# benchmark sweeps.
+
+flax
+jax>=0.5
+jaxlib>=0.5
+matplotlib
+ml-collections
+numpy
+optax
+scipy
+# SOAP: the patched soap-jax of pre-training, vendored in third_party/ (install
+# from the repository root)
+./third_party/soap_jax
+tabulate
+wandb
+pyyaml

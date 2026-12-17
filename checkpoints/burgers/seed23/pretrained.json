@@ -1,0 +1,20 @@
+{
+  "benchmark": "burgers",
+  "seed": 23,
+  "status": "ok",
+  "pretraining_iterations": 2000,
+  "optimizer": "Soap_SSBroyden2",
+  "sampler": "uniform",
+  "n_points": 8192,
+  "pretrained_l2re": 0.008658522164742001,
+  "pretrained_errors": {
+    "l2_error": 0.008658522164742001
+  },
+  "loss_weights": {
+    "ics": 1.4676450941497068,
+    "res": 0.9548289625350165
+  },
+  "params_hash": "3fc819bf2d68",
+  "config_hash": "0d335a50a9b5",
+  "wall_clock_s": 23.4
+}

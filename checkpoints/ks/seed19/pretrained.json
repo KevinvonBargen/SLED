@@ -1,0 +1,20 @@
+{
+  "benchmark": "ks",
+  "seed": 19,
+  "status": "ok",
+  "pretraining_iterations": 2000,
+  "optimizer": "Soap_SSBroyden2",
+  "sampler": "uniform",
+  "n_points": 8192,
+  "pretrained_l2re": 0.12977440141690977,
+  "pretrained_errors": {
+    "l2_error": 0.12977440141690977
+  },
+  "loss_weights": {
+    "ics": 1105.0902130464897,
+    "res": 0.9500116924913299
+  },
+  "params_hash": "3a8c4509ced3",
+  "config_hash": "a5796faea2ef",
+  "wall_clock_s": 34.9
+}

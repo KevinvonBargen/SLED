@@ -1,0 +1,22 @@
+# run outputs of the study scripts (benchmarks/<benchmark>/runs*/)
+# and of collect_results.py and diagnostics.py (benchmarks/results/)
+runs/
+runs_local/
+runs_smoke/
+runs_local_smoke/
+results/
+results_smoke/
+wandb/
+logs/
+
+# full-resolution references written by the data/gen_*.py scripts (not shipped)
+*_hires.mat
+*_hires.npz
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.venv/
+*.tmp

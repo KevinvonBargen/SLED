@@ -1,0 +1,23 @@
+{
+  "benchmark": "ginzburg_landau",
+  "seed": 13,
+  "status": "ok",
+  "pretraining_iterations": 20000,
+  "optimizer": "Soap_SSBroyden2",
+  "sampler": "uniform",
+  "n_points": 8192,
+  "pretrained_l2re": 0.2532701209822792,
+  "pretrained_errors": {
+    "u_error": 0.2532701209822792,
+    "v_error": 0.2578663282279159
+  },
+  "loss_weights": {
+    "ru": 0.6385416676860136,
+    "rv": 0.5591795106490095,
+    "u_ic": 215.5003167837301,
+    "v_ic": 168.97547200184613
+  },
+  "params_hash": "2359f60b43fe",
+  "config_hash": "279da381c801",
+  "wall_clock_s": 175.2
+}

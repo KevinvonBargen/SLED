@@ -1,0 +1,31 @@
+{
+  "benchmark": "rayleigh_taylor",
+  "seed": 3,
+  "status": "ok",
+  "pretraining_iterations": 20000,
+  "optimizer": "Soap_SSBroyden2",
+  "sampler": "las",
+  "n_points": 8192,
+  "pretrained_l2re": 0.345770148827442,
+  "pretrained_errors": {
+    "l2_error": 0.345770148827442,
+    "u_error": 0.5383746081419633,
+    "v_error": 0.28371586246508307,
+    "temp_error": 0.2152199758752797
+  },
+  "loss_weights": {
+    "rc": 0.7440027402626912,
+    "re": 0.9222400168430538,
+    "ru": 0.538620580139529,
+    "rv": 0.5336730188290579,
+    "temp_bc": 2.784512284127886,
+    "temp_ic": 4.8945417813403385,
+    "u_bc": 57.05214244411167,
+    "u_ic": 69.36607114643193,
+    "v_bc": 85.02429372243964,
+    "v_ic": 98.13899788614582
+  },
+  "params_hash": "ee7b3fb9a898",
+  "config_hash": "3f6eae07a126",
+  "wall_clock_s": 308.2
+}
